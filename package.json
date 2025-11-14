@@ -1,0 +1,15 @@
+{
+  "name": "seo-redirect-service",
+  "version": "1.0.0",
+  "description": "中转跳转页服务",
+  "main": "redirect-app.js",
+  "scripts": {
+    "start": "node redirect-app.js",
+    "pm2:start": "pm2 start redirect-app.js --name redirect-service",
+    "pm2:stop": "pm2 stop redirect-service"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
+  }
+}
